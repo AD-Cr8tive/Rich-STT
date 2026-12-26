@@ -20,15 +20,11 @@
 
 ## Download
 
-Open the [latest release](https://github.com/AD-Cr8tive/Rich-STT/releases/latest) and pick a build:
+## Download
 
-| Build | File | Notes |
-|---|---|---|
-| **GPU** (recommended) | `Rich-STT-v1.0.0-win64.zip` | For NVIDIA GPUs. Includes the CUDA runtime, so the unpacked folder is about 2 GB. |
-| **Lite** | `Rich-STT-v1.0.0-win64-lite.zip` | Much smaller, runs on the CPU only (slower). |
-
-1. Extract the zip anywhere and run `Rich-STT.exe`.
-2. On first launch, click **Download model** (about 1.6 GB, once). The model is stored in `%LOCALAPPDATA%\Rich-STT\model`, so updating the app never downloads it again. After that the app works fully offline.
+1. Open the [latest release](https://github.com/AD-Cr8tive/Rich-STT/releases/latest) and download `Rich-STT-v1.0.0-win64.zip` (about 1.3 GB; about 2 GB unpacked, mostly the NVIDIA CUDA runtime).
+2. Extract the zip anywhere and run `Rich-STT.exe`.
+3. On first launch, click **Download model** (about 1.6 GB, once). The model is stored in `%LOCALAPPDATA%\Rich-STT\model`, so updating the app never downloads it again. After that the app works fully offline.
 
 No Python needed. Slow connection? Use **Manual download** in the app (grab the files with any download manager), then **Select model folder**. If Windows SmartScreen or your antivirus warns about an unsigned app, see the [FAQ](#faq).
 
