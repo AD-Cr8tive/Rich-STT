@@ -1,0 +1,12 @@
+venv/
+model/
+__pycache__/
+*.pyc
+error.log
+result.*
+settings.json
+history.json
+build/
+dist/
+release/
+*.spec
